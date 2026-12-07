@@ -22,7 +22,7 @@ If a player reloads the page or loses the connection, opening the same link agai
 
 ## How it works
 
-The page is static and runs in the browser. The browsers connect directly with WebRTC through [PeerJS](https://peerjs.com/). PeerJS's public server is used to find the other browsers, and PeerJS's public relay carries the game when the two networks can't connect directly. The host's browser keeps the game state. Your color, your map options, the name you type (optional, shown to the other player), an anonymous player id, your guesses for the current game, and a history of your finished rounds (date, names, colors and scores, and the countries you and others named) are saved in your browser's local storage. History stays in this browser and is not sent to other players. There are no accounts and no analytics.
+The page is static and runs in the browser. The browsers connect directly with WebRTC through [PeerJS](https://peerjs.com/). PeerJS's public server is used to find the other browsers, and Google's public STUN server helps them find a direct route. When the two networks can't connect directly, the game is relayed through Cloudflare's TURN service. The host's browser keeps the game state. Your color, your map options, the name you type (optional, shown to the other player), an anonymous player id, your guesses for the current game, and a history of your finished rounds (date, names, colors and scores, and the countries you and others named) are saved in your browser's local storage. History stays in this browser and is not sent to other players. There are no accounts and no analytics.
 
 ## Map data
 
