@@ -1,6 +1,7 @@
 {
   "name": "Country Race",
   "short_name": "Country Race",
+  "description": "Country games to play with your friends: name every country, or guess the flags.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
